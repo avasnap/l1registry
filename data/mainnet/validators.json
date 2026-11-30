@@ -1360,12 +1360,12 @@
     "startTime": "1793407737",
     "endTime": "1795999737",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "6831ccba8fd8136557fde9e0096f68109c55a99caa266be80b6e7b6244c49f42",
     "firstSeenAt": "2026-10-01T05:48:22.201Z",
     "lastSeenAt": "2026-10-31T05:36:20.345Z",
     "lastUpdatedAt": "2026-10-31T05:36:20.345Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-42kmqmMDkmMyw2q6gS1uLi4wiXdC2NLwW": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-42kmqmMDkmMyw2q6gS1uLi4wiXdC2NLwW",
@@ -1531,12 +1531,12 @@
     "startTime": "1774984862",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "b8f85a0561ba41ad4f9e9028cc849294eef5b8982acc34f2d92059e9e3e70e7b",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-4RDTziscLemynQoDdjKa6X16jAkHexpNP": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-4RDTziscLemynQoDdjKa6X16jAkHexpNP",
@@ -1645,12 +1645,12 @@
     "startTime": "1794816114",
     "endTime": "1796025771",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "10b82f6b4d798adbcaf2c359744d368da048e8a84eb231944868ee901d9cf3ef",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-11-16T21:58:29.296Z",
     "lastUpdatedAt": "2026-11-16T21:58:29.296Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-4cwQT5hvhnhgYM7kJia4MK5kT8XLVZSNz": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-4cwQT5hvhnhgYM7kJia4MK5kT8XLVZSNz",
@@ -3868,12 +3868,12 @@
     "startTime": "1793430145",
     "endTime": "1796022000",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "ff8b5ac91fdcb408c00ca0884cf53bb6ae1ee16506ab5eb8b18e22f11ddb14ed",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-10-31T12:22:17.695Z",
     "lastUpdatedAt": "2026-10-31T12:22:17.695Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-7AAWuPxPBXs3DqTA9PDJZnzHowRkSadzB": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-7AAWuPxPBXs3DqTA9PDJZnzHowRkSadzB",
@@ -3906,12 +3906,12 @@
     "startTime": "1768290785",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "cbb7ccb4d7324da1c377caa9e3bb7b232ed758397d93f99974f68596e520b433",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-7EEYbCpedmA4bgHnnvhx4zXgMUpKe5Gkd": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-7EEYbCpedmA4bgHnnvhx4zXgMUpKe5Gkd",
@@ -5779,20 +5779,20 @@
     "_id": "11111111111111111111111111111111LpoYY:NodeID-AJQT8dYzaeGUaxZkSBivYKYAFRQjr87fN",
     "subnetId": "11111111111111111111111111111111LpoYY",
     "nodeId": "NodeID-AJQT8dYzaeGUaxZkSBivYKYAFRQjr87fN",
-    "weight": "551473513880979",
+    "weight": "556762283762499",
     "blsPublicKey": "0x88e7212c4a30eb0cf13d43b5c7c8232e6d4c8a81c833e89400f4a8a52900fe678a52f4c95aca4b39463578bdab1aab94",
     "proofOfPossession": "0x927f361d3027f7251eaed4c4e86439bf23f3db19501639e44c51896179607910a6a5da17e483d35d34f0e3d232233ba8137c8e530890d0eaa0896e90bb005f8c42d42ec82403bddd435e674b8f8ded4f38aa00b9c1fc1e837fc52c5175bbecb0",
     "connected": true,
     "uptime": 100,
-    "startTime": "1794604741",
-    "endTime": "1795982400",
+    "startTime": "1795987201",
+    "endTime": "1797364800",
     "validationId": null,
-    "stale": true,
-    "contentHash": "f8b163767885f5570412e06556ef3f7886996c2775ed71894f28aead83759f34",
+    "stale": false,
+    "contentHash": "f9e0c56bd19c99795a1179b2bdbea0cd5f1c3e3d15d7cb2dcc1f4448bcb0d976",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-11-14T06:16:47.366Z",
-    "lastUpdatedAt": "2026-11-14T06:16:47.366Z",
-    "staleSince": "2026-11-29T20:27:57.460Z"
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
+    "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-AL1WAtQHsgfUzoVJeTkaD1VQQcNQnM52U": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-AL1WAtQHsgfUzoVJeTkaD1VQQcNQnM52U",
@@ -6376,12 +6376,12 @@
     "startTime": "1774984861",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "fe95d52d9bb976e9cdffc7c0e53fb355c30b2e1f516938472d0fa7397e7a2bbe",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-BDFwWjNUNeLYrrfGmYqBMqZSGZQtmCcxx": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-BDFwWjNUNeLYrrfGmYqBMqZSGZQtmCcxx",
@@ -7212,12 +7212,12 @@
     "startTime": "1789920528",
     "endTime": "1795993200",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "2a802d1c528af2a84b86018685d760e064605a61fbc1a97efce53125919f06b4",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-09-20T20:47:05.380Z",
     "lastUpdatedAt": "2026-09-20T20:47:05.380Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-CLquKzhJZaQ2B5XxpKnk3HjnRsp6GXQoG": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-CLquKzhJZaQ2B5XxpKnk3HjnRsp6GXQoG",
@@ -7687,12 +7687,12 @@
     "startTime": "1793277087",
     "endTime": "1796025600",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "5dc420d20ed5e7959ae8339f8c4411afa37ef21f46ebcdff8c9e445bd9ddba4f",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-10-29T12:56:43.497Z",
     "lastUpdatedAt": "2026-10-29T12:56:43.497Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-DGgwYEY2U3GyzLBrJPZb9r3Nodi14tcVh": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-DGgwYEY2U3GyzLBrJPZb9r3Nodi14tcVh",
@@ -8192,19 +8192,19 @@
     "_id": "11111111111111111111111111111111LpoYY:NodeID-E5HpruNZc4rLWLF5RsFmPRD1HGhD5Fbd7",
     "subnetId": "11111111111111111111111111111111LpoYY",
     "nodeId": "NodeID-E5HpruNZc4rLWLF5RsFmPRD1HGhD5Fbd7",
-    "weight": "2005257058935",
+    "weight": "2001192952587",
     "blsPublicKey": "0x8bd317447d51a715a8816e4629435aba7415b1a66b10b7c75192fd25c6e0965e3ff50fcf8df7d096e01a38c8d2d8d5bd",
     "proofOfPossession": "0x95dd3cbbbf59419067a491387b2705b3992cbb8ac8ba4ebb235cf8b1a623c9f08ac23411a71fd76c4d193fd6904002f502df059928393843fe1489cc64cd203240e908794a54053a5452bbab525cff4adcb6373f9d81a414ed97f2a24c8a5bbd",
     "connected": true,
-    "uptime": 100,
-    "startTime": "1795813896",
-    "endTime": "1796002680",
+    "uptime": 98.5901,
+    "startTime": "1796003135",
+    "endTime": "1796256900",
     "validationId": null,
     "stale": false,
-    "contentHash": "754b7be7b580802976795fa5fdc20d3456622271a1fb30c6709568d043571a24",
+    "contentHash": "19bb3677fff21bb204a089d9eac3e78b7e0a6e62fffb5f2dbf70ede7af71c28b",
     "firstSeenAt": "2026-08-07T19:13:23.352Z",
-    "lastSeenAt": "2026-11-27T21:12:53.529Z",
-    "lastUpdatedAt": "2026-11-27T21:12:53.529Z",
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
     "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-E6GJmPWBnGKad7hPfxCK9GRwsuAKc2MJQ": {
@@ -8447,12 +8447,12 @@
     "startTime": "1793921761",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "874e3ae387123176ccd2133d1f0cb2907eb7e13306f12104ea332d53ad321de6",
     "firstSeenAt": "2026-07-02T19:50:21.267Z",
     "lastSeenAt": "2026-11-06T06:37:58.598Z",
     "lastUpdatedAt": "2026-11-06T06:37:58.598Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-ESRpVRqLwts8M93Ly9QPm4ZSdMF4wEpbt": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-ESRpVRqLwts8M93Ly9QPm4ZSdMF4wEpbt",
@@ -9622,14 +9622,14 @@
     "proofOfPossession": "0xb65969bd3675a84d0401f6e02e3dca311f61cd54862d4a02eb71f07d83021d1d9e399212966fe8c2336989bfa7eacfce0f662c74e8f0dbd40bed764362e7e2aa4cfb5799a9e664416192ecfda8e3209a7c1a9c3396776e749e524b70a775f4d0",
     "connected": true,
     "uptime": 100,
-    "startTime": "1792741370",
-    "endTime": "1796018400",
+    "startTime": "1796022793",
+    "endTime": "1798092000",
     "validationId": null,
     "stale": false,
-    "contentHash": "9e7b0e7c2bbd4fc3b8d8313e4f6070f9ace7e0b84f4f58679bbcf00292e674e5",
+    "contentHash": "7df4651fe30f38f72041a26958be0f046d5f167c24c4b48af56fc2e84add2e53",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-10-23T11:34:31.222Z",
-    "lastUpdatedAt": "2026-10-23T11:34:31.222Z",
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
     "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-Fne9db1hHMxQBPF2iT85VViuumbrr1TEd": {
@@ -9834,12 +9834,12 @@
     "startTime": "1788242619",
     "endTime": "1796022180",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "9a501f149465183f7bb43008ab28bfd1c8ae9328773627fbdcdb55200d0011cd",
     "firstSeenAt": "2026-07-15T08:34:22.755Z",
     "lastSeenAt": "2026-09-01T11:36:38.507Z",
     "lastUpdatedAt": "2026-09-01T11:36:38.507Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-G6AYw49mQHW9a3pMqk3TYtegoTRgECLWB": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-G6AYw49mQHW9a3pMqk3TYtegoTRgECLWB",
@@ -10423,12 +10423,12 @@
     "startTime": "1768290185",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "b2b72d7d5a1e24fe11acb30af2d3ba74abfc6068bef62ffb934075b1e8ffecf2",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-GuTDsR1tBFgQUbKqCf7J29yBo8ofudHEZ": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-GuTDsR1tBFgQUbKqCf7J29yBo8ofudHEZ",
@@ -10936,12 +10936,12 @@
     "startTime": "1777468830",
     "endTime": "1795993200",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "4c872b90d7f24d6ae2d68719ca8fbdde73e7750e86775f969e0a5d66ab9047ce",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-HhabFQMHG1jJPcVKqEarBABFMbRVnxiuW": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-HhabFQMHG1jJPcVKqEarBABFMbRVnxiuW",
@@ -12057,12 +12057,12 @@
     "startTime": "1793425329",
     "endTime": "1796018400",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "e42e9557a01b3c30ac453762e00d5fc72f3cee17343c34cdd9cedf1a42b8cf9c",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-10-31T12:22:17.695Z",
     "lastUpdatedAt": "2026-10-31T12:22:17.695Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-KLiUDfG672VocEHwbAwGxxFdCHovg1Zp5": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-KLiUDfG672VocEHwbAwGxxFdCHovg1Zp5",
@@ -12532,12 +12532,12 @@
     "startTime": "1794242222",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "d07e00f19ac220fe4eff74da98dc07b4e87de4f09c5fa5ce9aef40996113bcbb",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-11-09T22:17:52.410Z",
     "lastUpdatedAt": "2026-11-09T22:17:52.410Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-KvBcQpCDXbb3w8x7ktMhsx6rCq8eSYcd3": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-KvBcQpCDXbb3w8x7ktMhsx6rCq8eSYcd3",
@@ -13018,19 +13018,19 @@
     "_id": "11111111111111111111111111111111LpoYY:NodeID-LhGbevD4PDDRaXRVLgrgryu94skjB8FfM",
     "subnetId": "11111111111111111111111111111111LpoYY",
     "nodeId": "NodeID-LhGbevD4PDDRaXRVLgrgryu94skjB8FfM",
-    "weight": "9337326762548",
+    "weight": "9198582723603",
     "blsPublicKey": "0xb67efa377ea5edc04a6f20cdb9ed343cc3073eb3b808c3bc6309bb33c62c7acd88d0c34b6bc3fc260d5aa37107cbecbf",
     "proofOfPossession": "0xad66311b4e76e7ee5d40560b9ce8635cd818eb7edf8f93f1500150638a34a1334e9dda0825e1a5268db0211615111ff10bfca6a686cb8dcdfac1c3e34d3123d7fb8411e31ac8207cbe475f47b9e2849b5ed9395c1c1f7329d612233e61609313",
     "connected": true,
     "uptime": 100,
-    "startTime": "1794708125",
-    "endTime": "1795989902",
+    "startTime": "1796004158",
+    "endTime": "1797285936",
     "validationId": null,
     "stale": false,
-    "contentHash": "be5377fad26f0f87b7e458ab0f8736320a763ed5f2b6cf15f587f4395667fe34",
+    "contentHash": "d4f1c5ac447c4ba95ce8a7e2cb6a36ef13b04cf7553eb56625d6c804c796a517",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-11-15T06:23:50.187Z",
-    "lastUpdatedAt": "2026-11-15T06:23:50.187Z",
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
     "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-LiC9NDMWBoPmnwjGfEFKR2wBwyRJ5we7Y": {
@@ -13045,12 +13045,12 @@
     "startTime": "1774014301",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "b01cd33c0598d9cfd3ffb298e559f3d366b56d595d0b84c7ea4f94a13fe1df11",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-LkDLSLrAW1E7Sga1zng17L1AqrtkyWTGg": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-LkDLSLrAW1E7Sga1zng17L1AqrtkyWTGg",
@@ -13596,12 +13596,12 @@
     "startTime": "1794430381",
     "endTime": "1795996800",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "52ed4d1cace42046e49f3614155386ab7cc32742f21ea3a9199721423929521f",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-11-12T00:38:34.635Z",
     "lastUpdatedAt": "2026-11-12T00:38:34.635Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-MVRcFZmxaMJWedF4oVqsxT2YYkX3kSuGG": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-MVRcFZmxaMJWedF4oVqsxT2YYkX3kSuGG",
@@ -14793,12 +14793,12 @@
     "startTime": "1792424254",
     "endTime": "1795993200",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "c8db7992fddde50881bdc20b2f36238055c35033334ffa6ee57ce75e2d6f7a06",
     "firstSeenAt": "2026-09-20T20:47:05.380Z",
     "lastSeenAt": "2026-10-19T22:19:18.146Z",
     "lastUpdatedAt": "2026-10-19T22:19:18.146Z",
-    "staleSince": null
+    "staleSince": "2026-11-30T08:12:22.184Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-PKiUH3xw8SmVNVJsAqFV1mXwDXToFVATi": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-PKiUH3xw8SmVNVJsAqFV1mXwDXToFVATi",
@@ -16149,6 +16149,25 @@
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
     "staleSince": null
   },
+  "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-8nsDKpyuaj66hfACaSoFViWivAjcgcwsK": {
+    "_id": "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-8nsDKpyuaj66hfACaSoFViWivAjcgcwsK",
+    "subnetId": "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6",
+    "nodeId": "NodeID-8nsDKpyuaj66hfACaSoFViWivAjcgcwsK",
+    "weight": "1000000",
+    "blsPublicKey": "0x9064d5d1b806e03d1519ccd32fc0eae95acfd5ae959352066a1c4b8a9e761bcb6af4bcac49f498e7886bb7ea09788390",
+    "proofOfPossession": null,
+    "connected": null,
+    "uptime": null,
+    "startTime": "1796012490",
+    "endTime": null,
+    "validationId": "2qYUcU7oA7U7T8w7txEb4ocHxa1k4H2hkWn3yyfS8u8kr4dwEh",
+    "stale": false,
+    "contentHash": "bd0b8cd83eb19fdb46ff209181ac18817502cdfaa2ba9caee48e12d346af52ad",
+    "firstSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
+    "staleSince": null
+  },
   "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-APEm6yckz8hCBofDa9unQ1e4NiDXPpCZq": {
     "_id": "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-APEm6yckz8hCBofDa9unQ1e4NiDXPpCZq",
     "subnetId": "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6",
@@ -16261,6 +16280,25 @@
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "staleSince": null
+  },
+  "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-LXsPyjTjvsfSHfbY6DjKc8eoZiaq42dUQ": {
+    "_id": "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-LXsPyjTjvsfSHfbY6DjKc8eoZiaq42dUQ",
+    "subnetId": "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6",
+    "nodeId": "NodeID-LXsPyjTjvsfSHfbY6DjKc8eoZiaq42dUQ",
+    "weight": "1000000",
+    "blsPublicKey": "0xb9186d8f6ab71918c1676e16300c55a65eaced39e540f695115c18df0d2bfb5ccd052b1a9d464abe9504eae93e58a8d5",
+    "proofOfPossession": null,
+    "connected": null,
+    "uptime": null,
+    "startTime": "1796012003",
+    "endTime": null,
+    "validationId": "2UxJq1BXeUDBiFs4p3rgWsizigmML2CZoCjSSJjVt26tPwiVsH",
+    "stale": false,
+    "contentHash": "38e6a9a6bbcf970c007ff4c7e094cb7b7f91b35078ad0227def599636a391dd3",
+    "firstSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
     "staleSince": null
   },
   "21uUaTxVdR3Sp6SJhpcSrdH1g66aFoE8mPQDvwKJCjXNexo5y6:NodeID-M9XKnSnzVDbzMMKXBgradzdPD8bWq3HtD": {
@@ -40663,7 +40701,7 @@
     "_id": "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-NuQDePyvPK8acA4yeh5XCp7syRVRQMo95",
     "subnetId": "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC",
     "nodeId": "NodeID-NuQDePyvPK8acA4yeh5XCp7syRVRQMo95",
-    "weight": "77997362",
+    "weight": "77998432",
     "blsPublicKey": "0xb3c53f513a514d037b4c589c1bfd11ac40d7853f0b835a8de20ccdc38200622cdbf05bea63a80195cd3cb150de755c73",
     "proofOfPossession": null,
     "connected": null,
@@ -40672,10 +40710,10 @@
     "endTime": null,
     "validationId": "2t7Rw2DBS2w4FeUV3z6uj3LPuXy2BvEKgmYKupJLAiZrFCRxfa",
     "stale": false,
-    "contentHash": "c83543f844ad9e6e8a7da598dcaf24b25c13a1595182c649da16ed4454d7f655",
+    "contentHash": "7774a64c0061a8578067de3d927184f09d94a8a8088d76c7f3a3fa545ade11f3",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-11-29T07:20:31.562Z",
-    "lastUpdatedAt": "2026-11-29T07:20:31.562Z",
+    "lastSeenAt": "2026-11-30T08:12:22.184Z",
+    "lastUpdatedAt": "2026-11-30T08:12:22.184Z",
     "staleSince": null
   },
   "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-Nx7g4VdBtpF3akuL8XCCLHyejcuGjAmSD": {
