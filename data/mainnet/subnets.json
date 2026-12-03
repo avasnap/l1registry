@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 612,
-      "totalWeight": "177336056522044992"
+      "count": 613,
+      "totalWeight": "182088033269548727"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "fd301a9b8905914d77b88783891e3767bea7bf994f3bf0db5d11c47379ee4e32",
+    "contentHash": "c497f8a3c671a715a49a0ace9cc83bcf59153bb622547624f847fdd098cc868c",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-02T02:17:00.089Z",
-    "lastUpdatedAt": "2026-12-02T02:17:00.089Z",
+    "lastSeenAt": "2026-12-03T07:09:09.345Z",
+    "lastUpdatedAt": "2026-12-03T07:09:09.345Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -249,8 +249,8 @@
       "3USaEfTcoUhHxpKXvpAG916UKCUEyjrtkg2hBArBG3JyDP7my"
     ],
     "validatorSummary": {
-      "count": 12,
-      "totalWeight": "12000010"
+      "count": 10,
+      "totalWeight": "10000010"
     },
     "provenance": {
       "isL1": "derived",
@@ -265,10 +265,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "824fd51e4a90bd96a008b2197f042e22346ee5be5d66619a9d7d842b9343b9e8",
+    "contentHash": "817936cc701760daa5c56bc09e898591c3b7a21ea4f70fe78be7a710ae13ff0a",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-02T02:17:00.089Z",
-    "lastUpdatedAt": "2026-12-02T02:17:00.089Z",
+    "lastSeenAt": "2026-12-03T07:09:09.345Z",
+    "lastUpdatedAt": "2026-12-03T07:09:09.345Z",
     "staleSince": null
   },
   "22JVyUQPXbum5pK9WqC92Qyz9cmwW11MmKXAGn4m3G5TGBvDxd": {
@@ -3727,8 +3727,8 @@
       "2M47TxWHGnhNtq6pM5zPXdATBtuqubxn5EPFgFmEawCQr9WFML"
     ],
     "validatorSummary": {
-      "count": 10,
-      "totalWeight": "200"
+      "count": 11,
+      "totalWeight": "220"
     },
     "provenance": {
       "isL1": "derived",
@@ -3743,10 +3743,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "0686ad0b9506809055b7f8b446d4ea21a8bc27923446c9a32abde4bb93f915f1",
+    "contentHash": "5fa9584e9a4e4ed8448e8f02ab6232a879a56dfc800d34b6c713be2296463dce",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-11-27T21:12:53.529Z",
-    "lastUpdatedAt": "2026-11-27T21:12:53.529Z",
+    "lastSeenAt": "2026-12-03T07:09:09.345Z",
+    "lastUpdatedAt": "2026-12-03T07:09:09.345Z",
     "staleSince": null
   },
   "2Mi7V6HwKCEPxXTRG87o5tHACECkMPnJKP6UA3w1ote7j46GYT": {
@@ -16279,7 +16279,7 @@
     ],
     "validatorSummary": {
       "count": 222,
-      "totalWeight": "46046345803"
+      "totalWeight": "46046365280"
     },
     "provenance": {
       "isL1": "derived",
@@ -16294,10 +16294,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "be6dfd32edcf87f2f3667ab9f693eab1b7bb81b3fac518b5958d6cef35afa335",
+    "contentHash": "c468bba56f1b42688797a6695f7d7037c73ed30c762e9ff257a4f7fb9b8b9997",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-02T02:17:00.089Z",
-    "lastUpdatedAt": "2026-12-02T02:17:00.089Z",
+    "lastSeenAt": "2026-12-03T07:09:09.345Z",
+    "lastUpdatedAt": "2026-12-03T07:09:09.345Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
