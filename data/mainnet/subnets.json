@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 604,
-      "totalWeight": "178145500462149553"
+      "count": 609,
+      "totalWeight": "179440006825255419"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "fbc76cd0d3490f665a13f8191f9308f0ca84b99b8147a1789c9ebdc63a2e64a9",
+    "contentHash": "be80f8fe736aa9978e90fd32cd8d222216dd086a19902ec6e861df283efc3bb5",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-05T20:25:57.510Z",
-    "lastUpdatedAt": "2026-12-05T20:25:57.510Z",
+    "lastSeenAt": "2026-12-06T07:26:49.465Z",
+    "lastUpdatedAt": "2026-12-06T07:26:49.465Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -6602,7 +6602,7 @@
     ],
     "validatorSummary": {
       "count": 1,
-      "totalWeight": "1000"
+      "totalWeight": "1073"
     },
     "provenance": {
       "isL1": "derived",
@@ -6617,10 +6617,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "e1826d24dbced4452b4e2278b122c444d1854b14bb15bef06ac6055b5be42ae2",
+    "contentHash": "b51c42579db80d0f3db5ac7e6a2928b854d542fee513232db60c19bb83d0d9da",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-04T20:46:05.544Z",
-    "lastUpdatedAt": "2026-12-04T20:46:05.544Z",
+    "lastSeenAt": "2026-12-06T07:26:49.465Z",
+    "lastUpdatedAt": "2026-12-06T07:26:49.465Z",
     "staleSince": null
   },
   "2hBZBRc7SraKnT3AkPiCByYTFtWh6wKZViJ8QJpCjYhLyLCmQR": {
@@ -16317,8 +16317,8 @@
       "2tmrrBo1Lgt1mzzvPSFt73kkQKFas5d1AP88tv9cicwoFp8BSn"
     ],
     "validatorSummary": {
-      "count": 222,
-      "totalWeight": "46044803108"
+      "count": 220,
+      "totalWeight": "46004269376"
     },
     "provenance": {
       "isL1": "derived",
@@ -16333,10 +16333,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "44b1257fa4f1110f73375f406f1dce10ca2662928884217f1069ac90d9216e80",
+    "contentHash": "463f51a363d36e55d28a2367efe42336848014582a63e3597872ec02befda082",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-05T20:25:57.510Z",
-    "lastUpdatedAt": "2026-12-05T20:25:57.510Z",
+    "lastSeenAt": "2026-12-06T07:26:49.465Z",
+    "lastUpdatedAt": "2026-12-06T07:26:49.465Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
