@@ -15356,6 +15356,88 @@
     },
     "errors": []
   },
+  "6b5bea33-0836-440c-bc32-42fde49910b1": {
+    "_id": "6b5bea33-0836-440c-bc32-42fde49910b1",
+    "runId": "6b5bea33-0836-440c-bc32-42fde49910b1",
+    "network": "mainnet",
+    "startedAt": "2026-12-08T18:16:45.721Z",
+    "finishedAt": "2026-12-08T18:21:20.008Z",
+    "durationMs": 274287,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 533,
+      "subnets": 513,
+      "l1s": 354,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2190
+    },
+    "byVmType": {
+      "subnet-evm": 151,
+      "custom": 382
+    },
+    "byAccessTier": {
+      "C": 335,
+      "A": 24,
+      "unreachable": 174
+    },
+    "diff": {
+      "blockchains": {
+        "new": [
+          "RkBUzTove1NYPhN2a15WfXCthgqWuh6eY35EPNFHHBrLPc2sc"
+        ],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [
+          "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5"
+        ],
+        "changed": [
+          "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC",
+          "7f9jciLEX25NPJEaAz1X7XF44B1Q9UBwq6PdnCHm5mnUq1e1C",
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-6vMPaFBjdQnZhJHPib9z56MyDbtXagVhD",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-7egugJba9zkHxkg7dT6WHhbnYzMYVA2TE",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-AWw2HffUeZmep2RXPA6uLcNzJCwJgzVWJ",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-Gi6r4u8Dwic1jxagoMAGs8AdtfGeHSPEP",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-JetEz457sKh8sPY5rAVz6gguBM74VVFXa"
+        ],
+        "changed": [
+          "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-24av2sAAwx3id6GRzMyHCQnvxVXykQMZL",
+          "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-Ap4EMywSHH1wAdxhtyAa2v1GvvD8BezUT",
+          "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-NRT2FmfVG92acmVdr32ktrdk25sbSbr2c",
+          "11111111111111111111111111111111LpoYY:NodeID-Ki3GRuRtnrgL7pqiHay8hsowZUD13uv2b",
+          "11111111111111111111111111111111LpoYY:NodeID-Dy47rtrYr4eiyRTSnbaFi8KZVnR56XrUC",
+          "11111111111111111111111111111111LpoYY:NodeID-A61eBTKyJVZ7EGCRyVgUAmaLnEneG3TFR",
+          "11111111111111111111111111111111LpoYY:NodeID-6Aed6k5Zj6vffgNdvr29Z9VcdDxk5PoMq",
+          "11111111111111111111111111111111LpoYY:NodeID-Mgn3rXLLiFFmfha9xpKhNWS3vqz8rQGx3",
+          "11111111111111111111111111111111LpoYY:NodeID-JHW8PuzfXGiYC1JYnowoC88H4MXuwVmHv",
+          "11111111111111111111111111111111LpoYY:NodeID-LHbiZ4wCi7J79R5ZU3fbnm7jsWvxiaCfc",
+          "11111111111111111111111111111111LpoYY:NodeID-7t1QnC4UaigXZiHBbn3qV75qWiDjq6CZa",
+          "11111111111111111111111111111111LpoYY:NodeID-NXccpj75dHHFswk39PXtEqAv1qkNeDb5y",
+          "11111111111111111111111111111111LpoYY:NodeID-FFD7d9u2fwRqm9ZF1T9VxT1FAX2empiH7"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-KtKf9AuKyBvofsQE7Jn4eAzAndKHu1f4M",
+          "11111111111111111111111111111111LpoYY:NodeID-NZEnXQpa55wAhwpcUZFgSAREXW1FLdkzQ",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-3RzSt3JcAvW5mR8v8qWcDa3eteWgzTb6T",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-8v6TfT3qDGXm5zQiVQ9Wo6KAN2N6MBBgM",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-F96AxqULZZ7gn6zwehH79aJBFJHysSWEA",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-FtF1gMT4yNvg6QQi7Q17qjR9H6PtSRHHj",
+          "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib:NodeID-PZzaZgUa5zuH5FhNQKo1hsYHrwvJbkywG",
+          "7f9jciLEX25NPJEaAz1X7XF44B1Q9UBwq6PdnCHm5mnUq1e1C:NodeID-KtKf9AuKyBvofsQE7Jn4eAzAndKHu1f4M"
+        ]
+      }
+    },
+    "errors": []
+  },
   "6bca4759-4849-4022-ae23-71917261954a": {
     "_id": "6bca4759-4849-4022-ae23-71917261954a",
     "runId": "6bca4759-4849-4022-ae23-71917261954a",

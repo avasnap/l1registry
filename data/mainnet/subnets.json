@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 609,
-      "totalWeight": "182736221878903608"
+      "count": 610,
+      "totalWeight": "182813991461295718"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "31c7ad21430582a13fb12f18b343869d9516970f7449d9999c974e221499e4ae",
+    "contentHash": "1cb28a904e1461fdaed91e59b9870a947ed1d2f5d3b080f698464149f56ddfd1",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-08T01:56:41.580Z",
-    "lastUpdatedAt": "2026-12-08T01:56:41.580Z",
+    "lastSeenAt": "2026-12-08T18:16:45.721Z",
+    "lastUpdatedAt": "2026-12-08T18:16:45.721Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -10883,8 +10883,8 @@
       "2jRZvKtXY5nyWTqRwFh1KMHGrCRxJoULu4r2CsayWRnjdDGbV1"
     ],
     "validatorSummary": {
-      "count": 1,
-      "totalWeight": "1000"
+      "count": 0,
+      "totalWeight": "0"
     },
     "provenance": {
       "isL1": "derived",
@@ -10899,10 +10899,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "d71649cff7138b769ccfb2db77df60c81b9fa36ece227e2d0f15a62c6d9c6ed6",
+    "contentHash": "616d9d4081c777f6979d090065d7f945ee554964410794fc0aff3b8f72f846d3",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-08T18:16:45.721Z",
+    "lastUpdatedAt": "2026-12-08T18:16:45.721Z",
     "staleSince": null
   },
   "7je7Pz1wHDvX4QMLywjtVZWECHUNKMAgFewCQDaiYcFjFEvtE": {
@@ -13335,6 +13335,45 @@
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "staleSince": null
+  },
+  "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5": {
+    "_id": "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5",
+    "subnetId": "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5",
+    "isL1": false,
+    "isPermissioned": true,
+    "controlKeys": [
+      "P-avax14czksy53xp32nsk8322sph2rvs8wc2gefww9tu"
+    ],
+    "threshold": 1,
+    "locktime": "0",
+    "conversionId": "11111111111111111111111111111111LpoYY",
+    "managerChainId": "11111111111111111111111111111111LpoYY",
+    "managerAddress": null,
+    "blockchainIds": [
+      "RkBUzTove1NYPhN2a15WfXCthgqWuh6eY35EPNFHHBrLPc2sc"
+    ],
+    "validatorSummary": {
+      "count": 0,
+      "totalWeight": "0"
+    },
+    "provenance": {
+      "isL1": "derived",
+      "isPermissioned": "pchain",
+      "controlKeys": "pchain",
+      "threshold": "pchain",
+      "locktime": "pchain",
+      "conversionId": "pchain",
+      "managerChainId": "pchain",
+      "managerAddress": "pchain",
+      "validatorSummary": "pchain"
+    },
+    "fetchErrors": [],
+    "stale": false,
+    "contentHash": "8a31fd4da3066ae1635e06d4febc4982cf29681fd225aed02aa808023d5ea43f",
+    "firstSeenAt": "2026-12-08T18:16:45.721Z",
+    "lastSeenAt": "2026-12-08T18:16:45.721Z",
+    "lastUpdatedAt": "2026-12-08T18:16:45.721Z",
     "staleSince": null
   },
   "KjyXyFRyzRpXsrU7PUwEsr9sBAuLbBX3jyYbamRywXd7oFJJ2": {
@@ -16318,7 +16357,7 @@
     ],
     "validatorSummary": {
       "count": 220,
-      "totalWeight": "46004313453"
+      "totalWeight": "45999815803"
     },
     "provenance": {
       "isL1": "derived",
@@ -16333,10 +16372,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "2db92078882b6b640bd1937d61cc632ee775bada5813adbe77917f6828ccb6b2",
+    "contentHash": "eae6f02ea6b5ff4dcbdc46f552614f675b37c377d57773cd98d998c8dcf24c7e",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-08T01:56:41.580Z",
-    "lastUpdatedAt": "2026-12-08T01:56:41.580Z",
+    "lastSeenAt": "2026-12-08T18:16:45.721Z",
+    "lastUpdatedAt": "2026-12-08T18:16:45.721Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
