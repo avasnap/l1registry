@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 604,
-      "totalWeight": "178339897324658522"
+      "count": 600,
+      "totalWeight": "179113479990586048"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "060d75d6a3687280d5684a911435b7fffeb1d0f741e55248a15a7912265a86db",
+    "contentHash": "07b5b6f1398979d54b2b306ab990d244eba5c6d556ae3c2a33bf13c9ddb48436",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-09T20:50:55.302Z",
-    "lastUpdatedAt": "2026-12-09T20:50:55.302Z",
+    "lastSeenAt": "2026-12-10T14:24:47.487Z",
+    "lastUpdatedAt": "2026-12-10T14:24:47.487Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -13340,22 +13340,22 @@
   "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5": {
     "_id": "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5",
     "subnetId": "KfZZ6h9kJH8pTRycUfgakRUjKEA3ifh3cpkMAdUiVtLPUJKG5",
-    "isL1": false,
-    "isPermissioned": true,
+    "isL1": true,
+    "isPermissioned": false,
     "controlKeys": [
       "P-avax14czksy53xp32nsk8322sph2rvs8wc2gefww9tu"
     ],
     "threshold": 1,
     "locktime": "0",
-    "conversionId": "11111111111111111111111111111111LpoYY",
-    "managerChainId": "11111111111111111111111111111111LpoYY",
-    "managerAddress": null,
+    "conversionId": "2QbMwQf2EjY45JwifzVVMxGs1Zz8ScNGz32ZLoCfCx6nsG8n34",
+    "managerChainId": "RkBUzTove1NYPhN2a15WfXCthgqWuh6eY35EPNFHHBrLPc2sc",
+    "managerAddress": "0x0feedc0de0000000000000000000000000000000",
     "blockchainIds": [
       "RkBUzTove1NYPhN2a15WfXCthgqWuh6eY35EPNFHHBrLPc2sc"
     ],
     "validatorSummary": {
-      "count": 0,
-      "totalWeight": "0"
+      "count": 10,
+      "totalWeight": "505"
     },
     "provenance": {
       "isL1": "derived",
@@ -13370,10 +13370,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "8a31fd4da3066ae1635e06d4febc4982cf29681fd225aed02aa808023d5ea43f",
+    "contentHash": "b34e0ecd576f3615c79ab4b75123b1d49fdfd672936f23e816c56b33324ba20b",
     "firstSeenAt": "2026-12-08T18:16:45.721Z",
-    "lastSeenAt": "2026-12-08T18:16:45.721Z",
-    "lastUpdatedAt": "2026-12-08T18:16:45.721Z",
+    "lastSeenAt": "2026-12-10T14:24:47.487Z",
+    "lastUpdatedAt": "2026-12-10T14:24:47.487Z",
     "staleSince": null
   },
   "KjyXyFRyzRpXsrU7PUwEsr9sBAuLbBX3jyYbamRywXd7oFJJ2": {
@@ -16357,7 +16357,7 @@
     ],
     "validatorSummary": {
       "count": 220,
-      "totalWeight": "46001650293"
+      "totalWeight": "46001665753"
     },
     "provenance": {
       "isL1": "derived",
@@ -16372,10 +16372,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "b4b4a0f75218ddcc903fa7bc1d4d87ce08b98f8797f857ba6e39a60130c7dbe7",
+    "contentHash": "cf7ee588efb4b72d7c65348b68c93c90f6ccaf695182ece6060d4a0f5f225435",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-09T20:50:55.302Z",
-    "lastUpdatedAt": "2026-12-09T20:50:55.302Z",
+    "lastSeenAt": "2026-12-10T14:24:47.487Z",
+    "lastUpdatedAt": "2026-12-10T14:24:47.487Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
