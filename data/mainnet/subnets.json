@@ -16,7 +16,7 @@
     ],
     "validatorSummary": {
       "count": 608,
-      "totalWeight": "183922286885254973"
+      "totalWeight": "183404868777151791"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "9d335b61576639b3d076b5f41962016b4bc06fc3d6d877e8ba203c4adfff990f",
+    "contentHash": "fc483485fb8b1f9728f6b57a2bfab6fb9d75b0ef6be0c6cc9647c19027acda67",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-15T10:01:59.864Z",
-    "lastUpdatedAt": "2026-12-15T10:01:59.864Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -553,7 +553,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -580,10 +580,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "254eb1f73886a22c9a989cdc12cf8daa5ee8d033284d90cb2fcb31fd16a7002a",
+    "contentHash": "aa5451cdc65fd008cc4e216db5fea9fc91f0e6dca883dfd1f3e89c335b56e45f",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "23dqTMHK186m4Rzcn1ukJdmHy13nqido4LjTp5Kh9W6qBKaFib": {
@@ -5492,7 +5492,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -5519,10 +5519,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "8c7de9a391e4184b14a02c6949c4fbbd842d81ac86b39312159596a15261590a",
+    "contentHash": "593de85f7e4597a06f441e409251672c2738cb351895381ac89f1b0121a9a8af",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "2aAUfMAgWHQS6Zp8o6ffY7tCd1Qw6K8XGWS7jr4J3LSyHQja9j": {
@@ -7504,7 +7504,7 @@
     "isL1": true,
     "isPermissioned": false,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -7531,10 +7531,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "7afdb4526752945123dea5ae1567083eb35d1b449c9a4f70d6aca7ce43fc47c0",
+    "contentHash": "04c471558511b40bf0d9d5cf4ec374023769311426d296812b6d3c620962fa46",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "2mxZY7A2t1tuRMALW4BcBUPVGNR3LH1DXhftdbLAHm1QtDkFp8": {
@@ -8405,7 +8405,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -8432,10 +8432,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "4479dc9407ca6df50cfab051fd3b791727958dea08aa41d0b275169e33136c44",
+    "contentHash": "37a63fcfcaed704952414b84ccc281beb274eb4beda05b1b58d963427e36955d",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "2rdGAm5k6un1DDPrCFmdXaoPF5oweZuAS9yFcAQ73XoTMv9arp": {
@@ -8953,7 +8953,7 @@
     "isL1": true,
     "isPermissioned": false,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -8980,10 +8980,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "dbcabe6418ebeb2b20686706473ccd9a98f89206e12e21d203bec7bcbf58a63c",
+    "contentHash": "469304b2af55e7a69ff8ebda6cf05a5cb226df3395d882cda6faf9781edeae68",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "2tXXsnFJvB7HSYqUvcuJasTFZBWT8kDT7R1AE4nYx31oTAqn9": {
@@ -9187,7 +9187,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -9214,10 +9214,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "9e1ae47ea2a611f28cb43217daad44901eb51e8d469f1a903b2488690b052df7",
+    "contentHash": "5c38718feac94971ff530e30571892338c5a3e041cd02110a3cd09c182efb25c",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "2uoDdh9FZi4HFDKQMYAztVXSYEwYkknvo9EZJfnQbYrVw8k75n": {
@@ -12367,7 +12367,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -12394,10 +12394,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "837a32c3c75bc597e8aba4bce3ecde0474ed02c1efae2c942ca97c3dfb6618ad",
+    "contentHash": "ffb349e0c61a7cdb56c95fd62b4e1677763d91a8c19c35c85f506505cdbdf7d1",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "Eu2nGvNwpr9n5rXN4Zsv6C5iPw24rWbTz2Tisdo3Jhtog9Dzd": {
@@ -13382,7 +13382,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -13409,10 +13409,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "c657e6eaa042c7a638be67af963bf6faef080e4cd703cb36848609cb486927e6",
+    "contentHash": "15e965d6767fa6fbfadcf5ce66cfa14d40101b4a2e967c346486ac06361e9144",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "LJec2Rnn5grFL9qxiWDYi3Q7s9k651YikYAMeBZgJM1LSvZJY": {
@@ -13818,7 +13818,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -13845,10 +13845,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "116be621220ab79622309fb66159337058870f0fc19cb3154b05db5d114e993f",
+    "contentHash": "889b51e12a1fcb374c8b36a7530d6ca9b1607824df2d86a81f7814c2def2fa5f",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "P2waV6o9gea3Fi9n2wmxASceKhwUArKSvzPvNUC5gkA12X3rw": {
@@ -16102,7 +16102,7 @@
     "isL1": true,
     "isPermissioned": false,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -16129,10 +16129,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "9fffa9059ca2843fc898288dcada124efd2ea077cdaf75966b9239aed6682870",
+    "contentHash": "b5c3abf28ca925380d196db519b934ffa6e3cc8ebb434c674856f680e88be803",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "d4yfvAkTtX8PhSSfCCD8YBi4Ywi9CnwovANE2fYXFwyNhnKW6": {
@@ -19724,7 +19724,7 @@
     "isL1": false,
     "isPermissioned": true,
     "controlKeys": [
-      "P-avax18jma8ppw3nhx5r4ap8clazz0dps7rv5ukulre5"
+      "P-avax1ydxrfcfh9u2r5l6ws7q98wz9v0kvvdy8my4we3"
     ],
     "threshold": 1,
     "locktime": "0",
@@ -19732,7 +19732,9 @@
     "managerChainId": "11111111111111111111111111111111LpoYY",
     "managerAddress": null,
     "blockchainIds": [
-      "LeyX47frw3DQimRm6wW93Dc5DQVL6ahNMgzmvbDW6FTP6tfon"
+      "LeyX47frw3DQimRm6wW93Dc5DQVL6ahNMgzmvbDW6FTP6tfon",
+      "2os3CdKboQTRahXopfQrmFnW4y3bWH8wCft3NLHvmNW3c2JJMe",
+      "2XjFzmriwsF5rqogVhDhG3zvX9UmstJ7zpkp6Y6VLoz5yr5ycz"
     ],
     "validatorSummary": {
       "count": 0,
@@ -19751,10 +19753,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "93b72c900e72484d5fa34e32e4c26ad7bdcd5291f4dd13e5f9fcf6ca55afbc92",
+    "contentHash": "2c8fbc6b149696a52d864de39fe541ebae810ecb5cf538ad8d47c3aee9ab8573",
     "firstSeenAt": "2026-10-05T14:32:36.143Z",
-    "lastSeenAt": "2026-10-05T14:32:36.143Z",
-    "lastUpdatedAt": "2026-10-05T14:32:36.143Z",
+    "lastSeenAt": "2026-12-16T05:55:02.020Z",
+    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
     "staleSince": null
   },
   "y7aBBVA5nm5i3qv67AMVi7in4BGs2GG1SE54BivuFUY5ix6Ht": {
