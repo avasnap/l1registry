@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 608,
-      "totalWeight": "183404868777151791"
+      "count": 607,
+      "totalWeight": "183867933531006856"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "fc483485fb8b1f9728f6b57a2bfab6fb9d75b0ef6be0c6cc9647c19027acda67",
+    "contentHash": "cb024f3acb6866b3e3f0d3b834f97fc99921be4171e2d2d966e8c357ec91ccab",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-16T05:55:02.020Z",
-    "lastUpdatedAt": "2026-12-16T05:55:02.020Z",
+    "lastSeenAt": "2026-12-16T17:09:51.572Z",
+    "lastUpdatedAt": "2026-12-16T17:09:51.572Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -16357,7 +16357,7 @@
     ],
     "validatorSummary": {
       "count": 219,
-      "totalWeight": "46000630593"
+      "totalWeight": "46000633093"
     },
     "provenance": {
       "isL1": "derived",
@@ -16372,10 +16372,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "b68f9ff8ff44aad6b32156fdde0438edae75a1a9d46baf2f375f59bf73f1d3be",
+    "contentHash": "658fcdc870058a8b7219ff93bd565756a1c78180598c04a960dea9792134a35a",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-15T10:01:59.864Z",
-    "lastUpdatedAt": "2026-12-15T10:01:59.864Z",
+    "lastSeenAt": "2026-12-16T17:09:51.572Z",
+    "lastUpdatedAt": "2026-12-16T17:09:51.572Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
