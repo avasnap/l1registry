@@ -12320,6 +12320,61 @@
       }
     ]
   },
+  "4ed0cd57-7c82-4707-ac1d-a90bcf16e1bc": {
+    "_id": "4ed0cd57-7c82-4707-ac1d-a90bcf16e1bc",
+    "runId": "4ed0cd57-7c82-4707-ac1d-a90bcf16e1bc",
+    "network": "mainnet",
+    "startedAt": "2026-12-18T12:38:41.787Z",
+    "finishedAt": "2026-12-18T12:43:17.736Z",
+    "durationMs": 275949,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 535,
+      "subnets": 513,
+      "l1s": 355,
+      "legacySubnets": 157,
+      "permissioned": 157,
+      "validators": 2192
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 151
+    },
+    "byAccessTier": {
+      "C": 336,
+      "A": 24,
+      "unreachable": 175
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC",
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [],
+        "changed": [
+          "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-CEsABmctyhhNGQHbPGCRaAyejHEiAD1NU",
+          "11111111111111111111111111111111LpoYY:NodeID-Ki3GRuRtnrgL7pqiHay8hsowZUD13uv2b"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-22wjev1roSt8jieZ4SW8rJLG3YiWyvbV3",
+          "11111111111111111111111111111111LpoYY:NodeID-N4r8sLfeDVa2c9eDFpE4wuxJccUku3LKu",
+          "11111111111111111111111111111111LpoYY:NodeID-NPexpo2AXQ7RZC3wCKugj9q4y599pSfrb"
+        ]
+      }
+    },
+    "errors": []
+  },
   "4eed0408-df72-42a4-9502-804dd6f060c0": {
     "_id": "4eed0408-df72-42a4-9502-804dd6f060c0",
     "runId": "4eed0408-df72-42a4-9502-804dd6f060c0",

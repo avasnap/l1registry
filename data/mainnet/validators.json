@@ -125,12 +125,12 @@
     "startTime": "1794987485",
     "endTime": "1797583026",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "be398be68f660f8c31a98cc6b6953c7ddeec430bc77b670df7ccc04c49c2b28f",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-11-18T20:27:50.117Z",
     "lastUpdatedAt": "2026-11-18T20:27:50.117Z",
-    "staleSince": null
+    "staleSince": "2026-12-18T12:38:41.787Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-2ANCwYB9WCTK4g6Pa78ATNiPbQ7ZCpNFK": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-2ANCwYB9WCTK4g6Pa78ATNiPbQ7ZCpNFK",
@@ -12510,14 +12510,14 @@
     "proofOfPossession": "0xa1f6bc7d51aed3946d03d1ade586c6f93d77c3b5e6b8a77b6b73fb8b401502efa158761e04d27685876e4504abe571ae0e350b3280b314df00ccb1cb15097723ceef01aa543d7dadcaf2aeac111c8313ea305bc7971dda46e32f6d1612cdd32c",
     "connected": false,
     "uptime": 0,
-    "startTime": "1797423840",
-    "endTime": "1797596810",
+    "startTime": "1797596992",
+    "endTime": "1797769970",
     "validationId": null,
     "stale": false,
-    "contentHash": "2f8babf9ac4018b9bdf73ecfbd4a5078cf67cadc776f66d22c9403db7cae727b",
+    "contentHash": "1f56ed91d3e347b1be771c5467d327eca5b70bc75c32c2eff49e42de49ef936f",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-16T17:09:51.572Z",
-    "lastUpdatedAt": "2026-12-16T17:09:51.572Z",
+    "lastSeenAt": "2026-12-18T12:38:41.787Z",
+    "lastUpdatedAt": "2026-12-18T12:38:41.787Z",
     "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-KjgTVCY4qPmt4nX7vdwqGjUycbf3dHNcZ": {
@@ -14242,12 +14242,12 @@
     "startTime": "1795002282",
     "endTime": "1797597760",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "13292b35683d5c36f1a380a20acf31e4f32158209d7cf227b4cd97d63bfb3f34",
     "firstSeenAt": "2026-06-21T05:17:53.947Z",
     "lastSeenAt": "2026-11-18T20:27:50.117Z",
     "lastUpdatedAt": "2026-11-18T20:27:50.117Z",
-    "staleSince": null
+    "staleSince": "2026-12-18T12:38:41.787Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-N5FWBAn5j1UVxb3nH45N9DyXEAaeZiU4q": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-N5FWBAn5j1UVxb3nH45N9DyXEAaeZiU4q",
@@ -14432,12 +14432,12 @@
     "startTime": "1794830467",
     "endTime": "1797595566",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "c179b731c0b76892fe0d1fbc9995dab43fd6e226f234dafe7eaec096581574df",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-11-16T21:58:29.296Z",
     "lastUpdatedAt": "2026-11-16T21:58:29.296Z",
-    "staleSince": null
+    "staleSince": "2026-12-18T12:38:41.787Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-NVSSRYMjjYyMkUpt7AHXWnKNTTJCd8UbS": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-NVSSRYMjjYyMkUpt7AHXWnKNTTJCd8UbS",
@@ -39656,7 +39656,7 @@
     "_id": "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-CEsABmctyhhNGQHbPGCRaAyejHEiAD1NU",
     "subnetId": "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC",
     "nodeId": "NodeID-CEsABmctyhhNGQHbPGCRaAyejHEiAD1NU",
-    "weight": "7704171",
+    "weight": "7601171",
     "blsPublicKey": "0xb4ddf7729dfb584ccbc2659238f6c7b7335de3857c425414a9c3bf0ec0af0d237c8e27acb3b434050db8b9b42661740d",
     "proofOfPossession": null,
     "connected": null,
@@ -39665,10 +39665,10 @@
     "endTime": null,
     "validationId": "2nRJLf9HTXprvNAX3FckATVFyCD4f3qaXbP5q7qnKYhLD1eLCd",
     "stale": false,
-    "contentHash": "b79a66cbdb2d78b15573c5811b12d0c157eeee821d8ecc9e128d67301157e3f4",
+    "contentHash": "a6249f9cd46ae7a8a17c75b914877f61c1c761519d50b0fffd73d392e765c2b2",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-08T01:56:41.580Z",
-    "lastUpdatedAt": "2026-12-08T01:56:41.580Z",
+    "lastSeenAt": "2026-12-18T12:38:41.787Z",
+    "lastUpdatedAt": "2026-12-18T12:38:41.787Z",
     "staleSince": null
   },
   "eYwmVU67LmSfZb1RwqCMhBYkFyG8ftxn6jAwqzFmxC9STBWLC:NodeID-CMVAefJ6URQDggCyXYzeCJF6kEHiWixYF": {
