@@ -3680,6 +3680,63 @@
     },
     "errors": []
   },
+  "18685889-fc04-44f5-9525-a9c7245f0950": {
+    "_id": "18685889-fc04-44f5-9525-a9c7245f0950",
+    "runId": "18685889-fc04-44f5-9525-a9c7245f0950",
+    "network": "mainnet",
+    "startedAt": "2026-12-19T11:58:39.926Z",
+    "finishedAt": "2026-12-19T12:03:14.576Z",
+    "durationMs": 274650,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 535,
+      "subnets": 513,
+      "l1s": 355,
+      "legacySubnets": 157,
+      "permissioned": 157,
+      "validators": 2197
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 151
+    },
+    "byAccessTier": {
+      "C": 336,
+      "A": 24,
+      "unreachable": 175
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [
+          "11111111111111111111111111111111LpoYY:NodeID-DUaZUc8PAaMa9C6u4wjJz8WW3gaBC8LoW",
+          "11111111111111111111111111111111LpoYY:NodeID-CAM81srx3wy6Q8rpTSjAo6tRYjtyeYBuy",
+          "11111111111111111111111111111111LpoYY:NodeID-Dk1YXQAEz9kFwm3zKJiD3YkAvMZNgbxCX"
+        ],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-31VVEDVeczLi7RsLbwQCY73ADEN6umVJr",
+          "11111111111111111111111111111111LpoYY:NodeID-FSVE4bLw5phTiX8nSxKxqXoesq1AxoZR8",
+          "11111111111111111111111111111111LpoYY:NodeID-9EizvTJhGPtcwRExBgYySaJMt6syztj2X",
+          "11111111111111111111111111111111LpoYY:NodeID-2vqpM9z6ra74TFvLwY6Nw7XNqowUzH14B",
+          "11111111111111111111111111111111LpoYY:NodeID-G5TZN5khBjznVUKogXsh6KJthddgc7Eji"
+        ],
+        "wentStale": []
+      }
+    },
+    "errors": []
+  },
   "19f169cc-fcde-4a59-a31d-bde9bb5e218d": {
     "_id": "19f169cc-fcde-4a59-a31d-bde9bb5e218d",
     "runId": "19f169cc-fcde-4a59-a31d-bde9bb5e218d",
