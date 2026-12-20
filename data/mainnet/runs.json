@@ -12537,6 +12537,58 @@
     },
     "errors": []
   },
+  "4f434310-fda0-4386-ba3d-42228fa4771a": {
+    "_id": "4f434310-fda0-4386-ba3d-42228fa4771a",
+    "runId": "4f434310-fda0-4386-ba3d-42228fa4771a",
+    "network": "mainnet",
+    "startedAt": "2026-12-20T12:07:29.952Z",
+    "finishedAt": "2026-12-20T12:12:04.636Z",
+    "durationMs": 274684,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 535,
+      "subnets": 513,
+      "l1s": 355,
+      "legacySubnets": 157,
+      "permissioned": 157,
+      "validators": 2198
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 151
+    },
+    "byAccessTier": {
+      "C": 337,
+      "unreachable": 175,
+      "A": 23
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-5UW1pHAXDJi1tRFfGSEgujuExMztq6sCc",
+          "11111111111111111111111111111111LpoYY:NodeID-6GT9DfKUYXym1zB4yT5Hc1xBrFCem6Nhe"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-H7g4YgYeqFGXvnswgckdc6aej4RNfaV56"
+        ]
+      }
+    },
+    "errors": []
+  },
   "4f6600fa-7cf7-4c7a-b298-67683ea53600": {
     "_id": "4f6600fa-7cf7-4c7a-b298-67683ea53600",
     "runId": "4f6600fa-7cf7-4c7a-b298-67683ea53600",
