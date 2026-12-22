@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 614,
-      "totalWeight": "188997371759144163"
+      "count": 621,
+      "totalWeight": "190359688652472743"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "0a8368d9c6f9980a88c0af94fdb88a56cb926fadd0839cb69ad2d916ef378bac",
+    "contentHash": "5aa949b485ead4bd5f1ab2602e4fa630aab8f2e97b3fa5c9815d5d7b7ab2d42d",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-22T13:55:57.356Z",
-    "lastUpdatedAt": "2026-12-22T13:55:57.356Z",
+    "lastSeenAt": "2026-12-22T23:01:06.478Z",
+    "lastUpdatedAt": "2026-12-22T23:01:06.478Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -11140,6 +11140,45 @@
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
     "staleSince": null
   },
+  "8XuQK3oThonJzhpCRtwxLD7AGpyznF5J49kfqkvML6T1qkuee": {
+    "_id": "8XuQK3oThonJzhpCRtwxLD7AGpyznF5J49kfqkvML6T1qkuee",
+    "subnetId": "8XuQK3oThonJzhpCRtwxLD7AGpyznF5J49kfqkvML6T1qkuee",
+    "isL1": false,
+    "isPermissioned": true,
+    "controlKeys": [
+      "P-avax19ymxgcft6cd7pkz7fpz6fj4rd5saqdp3t0a72c"
+    ],
+    "threshold": 1,
+    "locktime": "0",
+    "conversionId": "11111111111111111111111111111111LpoYY",
+    "managerChainId": "11111111111111111111111111111111LpoYY",
+    "managerAddress": null,
+    "blockchainIds": [
+      "zW7BACsksaacnZXYvMdBJbgT5yU7jDebFHnPoptsQYN91ns14"
+    ],
+    "validatorSummary": {
+      "count": 0,
+      "totalWeight": "0"
+    },
+    "provenance": {
+      "isL1": "derived",
+      "isPermissioned": "pchain",
+      "controlKeys": "pchain",
+      "threshold": "pchain",
+      "locktime": "pchain",
+      "conversionId": "pchain",
+      "managerChainId": "pchain",
+      "managerAddress": "pchain",
+      "validatorSummary": "pchain"
+    },
+    "fetchErrors": [],
+    "stale": false,
+    "contentHash": "6862709cfcd64f9c4a2f1123735a368e3cfacdc8c726ef72e64c476871dbd6a8",
+    "firstSeenAt": "2026-12-22T23:01:06.478Z",
+    "lastSeenAt": "2026-12-22T23:01:06.478Z",
+    "lastUpdatedAt": "2026-12-22T23:01:06.478Z",
+    "staleSince": null
+  },
   "8memoZjjcw3PoJzr8DSUorQkr45DqgEvakLA41tfuj121ziMu": {
     "_id": "8memoZjjcw3PoJzr8DSUorQkr45DqgEvakLA41tfuj121ziMu",
     "subnetId": "8memoZjjcw3PoJzr8DSUorQkr45DqgEvakLA41tfuj121ziMu",
@@ -16357,7 +16396,7 @@
     ],
     "validatorSummary": {
       "count": 218,
-      "totalWeight": "45998324790"
+      "totalWeight": "45999025490"
     },
     "provenance": {
       "isL1": "derived",
@@ -16372,10 +16411,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "e26ec76c2e3a99962534e12811cb6852b8c1d767b553c9cf66b9b1deb6665569",
+    "contentHash": "166c6e88912d073191f9c0d07d947c49663b67021cd69a63755331aa3da6a500",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-22T13:55:57.356Z",
-    "lastUpdatedAt": "2026-12-22T13:55:57.356Z",
+    "lastSeenAt": "2026-12-22T23:01:06.478Z",
+    "lastUpdatedAt": "2026-12-22T23:01:06.478Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
@@ -18777,6 +18816,45 @@
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
+    "staleSince": null
+  },
+  "srEkGJdtUmuy6yysKTc2d8jf39Coihj5NJsigWGpehNzAuTNW": {
+    "_id": "srEkGJdtUmuy6yysKTc2d8jf39Coihj5NJsigWGpehNzAuTNW",
+    "subnetId": "srEkGJdtUmuy6yysKTc2d8jf39Coihj5NJsigWGpehNzAuTNW",
+    "isL1": true,
+    "isPermissioned": false,
+    "controlKeys": [
+      "P-avax19ymxgcft6cd7pkz7fpz6fj4rd5saqdp3t0a72c"
+    ],
+    "threshold": 1,
+    "locktime": "0",
+    "conversionId": "NbrXVXLQKSsyNTCGnWNDqdFCiNHNbEmtgK5nXPM596nXcjE1W",
+    "managerChainId": "2oW8fqhFyLp3Ud8CZtuJexDmg9QL5huaButaXvmvnqU4xzGCJq",
+    "managerAddress": "0xfacade0000000000000000000000000000000000",
+    "blockchainIds": [
+      "2oW8fqhFyLp3Ud8CZtuJexDmg9QL5huaButaXvmvnqU4xzGCJq"
+    ],
+    "validatorSummary": {
+      "count": 3,
+      "totalWeight": "300000000000000"
+    },
+    "provenance": {
+      "isL1": "derived",
+      "isPermissioned": "pchain",
+      "controlKeys": "pchain",
+      "threshold": "pchain",
+      "locktime": "pchain",
+      "conversionId": "pchain",
+      "managerChainId": "pchain",
+      "managerAddress": "pchain",
+      "validatorSummary": "pchain"
+    },
+    "fetchErrors": [],
+    "stale": false,
+    "contentHash": "5c11e55bd62e33cac0b17c1af60dc84332ffe4c130116f1319e7c9983683ce87",
+    "firstSeenAt": "2026-12-22T23:01:06.478Z",
+    "lastSeenAt": "2026-12-22T23:01:06.478Z",
+    "lastUpdatedAt": "2026-12-22T23:01:06.478Z",
     "staleSince": null
   },
   "suLYgJcRcsdytVDpXJfPgrRWZt4tBSP6SZaxZNgByocK7zKJ7": {
