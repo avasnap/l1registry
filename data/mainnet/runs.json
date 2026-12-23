@@ -33987,6 +33987,66 @@
     },
     "errors": []
   },
+  "d7966200-3a50-418b-9d2d-4a9541fd178a": {
+    "_id": "d7966200-3a50-418b-9d2d-4a9541fd178a",
+    "runId": "d7966200-3a50-418b-9d2d-4a9541fd178a",
+    "network": "mainnet",
+    "startedAt": "2026-12-23T13:42:28.980Z",
+    "finishedAt": "2026-12-23T13:47:05.490Z",
+    "durationMs": 276510,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2206
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 153
+    },
+    "byAccessTier": {
+      "C": 338,
+      "unreachable": 176,
+      "A": 23
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-31VVEDVeczLi7RsLbwQCY73ADEN6umVJr",
+          "11111111111111111111111111111111LpoYY:NodeID-FSVE4bLw5phTiX8nSxKxqXoesq1AxoZR8",
+          "11111111111111111111111111111111LpoYY:NodeID-9EizvTJhGPtcwRExBgYySaJMt6syztj2X",
+          "11111111111111111111111111111111LpoYY:NodeID-2vqpM9z6ra74TFvLwY6Nw7XNqowUzH14B",
+          "11111111111111111111111111111111LpoYY:NodeID-DUaZUc8PAaMa9C6u4wjJz8WW3gaBC8LoW",
+          "11111111111111111111111111111111LpoYY:NodeID-CAM81srx3wy6Q8rpTSjAo6tRYjtyeYBuy",
+          "11111111111111111111111111111111LpoYY:NodeID-Dk1YXQAEz9kFwm3zKJiD3YkAvMZNgbxCX",
+          "11111111111111111111111111111111LpoYY:NodeID-Ld5Yh3Pmg4ay5cwpcCDrxFLmXKsJdVxeF",
+          "11111111111111111111111111111111LpoYY:NodeID-EZGXT7dPe2JuvdJ84HDzj2uH3qhySH94T",
+          "11111111111111111111111111111111LpoYY:NodeID-7vAjvY2EvTmp8XDM7DSZCVHDipmFRiihU"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-Kc1nrEyag1oHanzoNAH2rdq5ZMhEiTpfG"
+        ]
+      }
+    },
+    "errors": []
+  },
   "d823a9a6-f02c-4dd9-9537-bfeccafc46a8": {
     "_id": "d823a9a6-f02c-4dd9-9537-bfeccafc46a8",
     "runId": "d823a9a6-f02c-4dd9-9537-bfeccafc46a8",
