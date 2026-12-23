@@ -562,12 +562,12 @@
     "startTime": "1790175509",
     "endTime": "1797991286",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "fd9934278e07af2e5e334f6afacdb39760213ed4668f112039847773fd20bed1",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-09-23T16:55:14.200Z",
     "lastUpdatedAt": "2026-09-23T16:55:14.200Z",
-    "staleSince": null
+    "staleSince": "2026-12-23T05:56:28.624Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-2pNQqfaBqMqwWgeJiqPbmHZk1cUtWcjqb": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-2pNQqfaBqMqwWgeJiqPbmHZk1cUtWcjqb",
@@ -1984,33 +1984,33 @@
     "proofOfPossession": "0x92436d7e089141c556db1ec3f77d594595d8bf209efdb4090867f9c249dce482bc38def2c132bf99e72e11b50286055d0e5458e7e7fbb3680579cabb0fef9ae5a4ea35fd18f6e2da565f91411475758df9d8525fe0fb6a192a8702a81d48a005",
     "connected": false,
     "uptime": 0,
-    "startTime": "1797815872",
-    "endTime": "1797988850",
+    "startTime": "1797988870",
+    "endTime": "1798161847",
     "validationId": null,
     "stale": false,
-    "contentHash": "4d62a47ff60f0f2cd1b7f333553a4b4ac7e8a054e5a55bf9c53e382bf3e1724b",
+    "contentHash": "924ef5d0f29f9d899a85fc69a57e8dc50f8711c6575af049a2638236328b68bd",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-21T05:32:32.965Z",
-    "lastUpdatedAt": "2026-12-21T05:32:32.965Z",
+    "lastSeenAt": "2026-12-23T05:56:28.624Z",
+    "lastUpdatedAt": "2026-12-23T05:56:28.624Z",
     "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-4xPFhnudEnoSKEFbQxNMXfWZGe4DTr5NH": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-4xPFhnudEnoSKEFbQxNMXfWZGe4DTr5NH",
     "subnetId": "11111111111111111111111111111111LpoYY",
     "nodeId": "NodeID-4xPFhnudEnoSKEFbQxNMXfWZGe4DTr5NH",
-    "weight": "2048081603993",
+    "weight": "2048512024928",
     "blsPublicKey": "0x85a55726c6a7d6e142edf81119c74ae600f49c754ea545e672f1b0081bb289a8e367767789992949d4580cb38e6b6075",
     "proofOfPossession": "0x9616f0f82a9dde367b560a4fcc9fed4cffaa42969691961fb7c5c7477e2aea6563d0a8766f9c7a77ee2f55e47f02904607a556f285219dbfc580f8542a1460390741f74282ca7a16ba369d62c9676cb552aeec33665107944e9604acdf097150",
     "connected": true,
-    "uptime": 100,
-    "startTime": "1797813987",
-    "endTime": "1797986787",
+    "uptime": 98.4051,
+    "startTime": "1797986787",
+    "endTime": "1798159587",
     "validationId": null,
     "stale": false,
-    "contentHash": "b80f5e867294ad759e95fb231b20b1b80f2ab971deb03f0d4065b3e22ce6b545",
+    "contentHash": "b7caba7f504ae13a5ce25e4d1c722bfed360abbad4b6afccb442c8bf208cd7e1",
     "firstSeenAt": "2026-09-23T21:28:28.940Z",
-    "lastSeenAt": "2026-12-21T05:32:32.965Z",
-    "lastUpdatedAt": "2026-12-21T05:32:32.965Z",
+    "lastSeenAt": "2026-12-23T05:56:28.624Z",
+    "lastUpdatedAt": "2026-12-23T05:56:28.624Z",
     "staleSince": null
   },
   "11111111111111111111111111111111LpoYY:NodeID-4z47Mx6NWTB75ppbdYHxgNKcFnJsxxLq1": {
@@ -3260,12 +3260,12 @@
     "startTime": "1797434821",
     "endTime": "1797984000",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "5a8f17fe548fd0a9952ca1a2132539632b185da5726dcf440357d74f59e9eedd",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-12-16T17:09:51.572Z",
     "lastUpdatedAt": "2026-12-16T17:09:51.572Z",
-    "staleSince": null
+    "staleSince": "2026-12-23T05:56:28.624Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-6SamCTx3zkwaUeLcZGYBdkYmsrhVBBbmW": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-6SamCTx3zkwaUeLcZGYBdkYmsrhVBBbmW",
@@ -4438,12 +4438,12 @@
     "startTime": "1796781683",
     "endTime": "1797991342",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "da22dee84d78b393dee0abd75c7724df8d39a956c089adc23f8a99631068e7bb",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-12-09T03:46:47.406Z",
     "lastUpdatedAt": "2026-12-09T03:46:47.406Z",
-    "staleSince": null
+    "staleSince": "2026-12-23T05:56:28.624Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-7vRrtUZBPB68YPfobsn7PFRy4wvgAPrGy": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-7vRrtUZBPB68YPfobsn7PFRy4wvgAPrGy",
@@ -4989,12 +4989,12 @@
     "startTime": "1782379321",
     "endTime": "1797984000",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "9e269c9c9280c95e8f152eb20f751000ae968910ad7d1abd0f79a20b2140316b",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-25T09:43:08.742Z",
     "lastUpdatedAt": "2026-06-25T09:43:08.742Z",
-    "staleSince": null
+    "staleSince": "2026-12-23T05:56:28.624Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-98JuUPhpQBgiY9ozqFTh8rEjx3jL9D3aJ": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-98JuUPhpQBgiY9ozqFTh8rEjx3jL9D3aJ",
@@ -12551,12 +12551,12 @@
     "startTime": "1796669163",
     "endTime": "1797984000",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "b78a32e89d96f771b04e77482c1ae8385a2a181c9c2e5e3cd6e4975600ce0a7a",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-12-08T01:56:41.580Z",
     "lastUpdatedAt": "2026-12-08T01:56:41.580Z",
-    "staleSince": null
+    "staleSince": "2026-12-23T05:56:28.624Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-KeyQeQwf1D4bzdcHVP34xXXWhJzFjVTSj": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-KeyQeQwf1D4bzdcHVP34xXXWhJzFjVTSj",
@@ -15933,12 +15933,12 @@
     "startTime": "1780670901",
     "endTime": "1798005600",
     "validationId": null,
-    "stale": false,
+    "stale": true,
     "contentHash": "4021ffb089712498b34720e6c291272626ca663e12232b43d98b213e84eebcf3",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
     "lastSeenAt": "2026-06-10T21:06:39.932Z",
     "lastUpdatedAt": "2026-06-10T21:06:39.932Z",
-    "staleSince": null
+    "staleSince": "2026-12-23T05:56:28.624Z"
   },
   "11111111111111111111111111111111LpoYY:NodeID-jz1mR5zZukizoZEZ1Wa17h18Kou1Rfzt": {
     "_id": "11111111111111111111111111111111LpoYY:NodeID-jz1mR5zZukizoZEZ1Wa17h18Kou1Rfzt",

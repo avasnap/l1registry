@@ -28124,6 +28124,63 @@
     },
     "errors": []
   },
+  "b521731b-d09c-41f7-b6d5-27e54cfd28ab": {
+    "_id": "b521731b-d09c-41f7-b6d5-27e54cfd28ab",
+    "runId": "b521731b-d09c-41f7-b6d5-27e54cfd28ab",
+    "network": "mainnet",
+    "startedAt": "2026-12-23T05:56:28.624Z",
+    "finishedAt": "2026-12-23T06:01:03.283Z",
+    "durationMs": 274659,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2206
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 153
+    },
+    "byAccessTier": {
+      "C": 338,
+      "unreachable": 176,
+      "A": 23
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-4xPFhnudEnoSKEFbQxNMXfWZGe4DTr5NH",
+          "11111111111111111111111111111111LpoYY:NodeID-4vRSaeFJNXXNZ5RrdVhfi8kQBY7bE5soU"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-2jVjubLa7oz6mJpzr3qLVX5KXB7iwLeHQ",
+          "11111111111111111111111111111111LpoYY:NodeID-6SRTztHrJX4toRhUSTuRELhWhpPUHynA7",
+          "11111111111111111111111111111111LpoYY:NodeID-7vAjvY2EvTmp8XDM7DSZCVHDipmFRiihU",
+          "11111111111111111111111111111111LpoYY:NodeID-97YcEjhnPJ9pw8vRtCPtqGvm34EDZTNpK",
+          "11111111111111111111111111111111LpoYY:NodeID-Ke8wJKU52g34V5BuHfGqeN6P7JGdPZSh3",
+          "11111111111111111111111111111111LpoYY:NodeID-i9uQjR8P5Wzd1wTLeALkZ2oXqKjMKQbs"
+        ]
+      }
+    },
+    "errors": []
+  },
   "b69b61b1-5641-4255-a1d1-6b32a4346195": {
     "_id": "b69b61b1-5641-4255-a1d1-6b32a4346195",
     "runId": "b69b61b1-5641-4255-a1d1-6b32a4346195",
