@@ -18009,6 +18009,66 @@
     },
     "errors": []
   },
+  "773a5ccf-8f86-46f8-8aa5-a38e7cd9bb29": {
+    "_id": "773a5ccf-8f86-46f8-8aa5-a38e7cd9bb29",
+    "runId": "773a5ccf-8f86-46f8-8aa5-a38e7cd9bb29",
+    "network": "mainnet",
+    "startedAt": "2026-12-24T05:58:54.119Z",
+    "finishedAt": "2026-12-24T06:03:27.921Z",
+    "durationMs": 273802,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2198
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 153
+    },
+    "byAccessTier": {
+      "C": 338,
+      "unreachable": 176,
+      "A": 23
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "srEkGJdtUmuy6yysKTc2d8jf39Coihj5NJsigWGpehNzAuTNW",
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [
+          "srEkGJdtUmuy6yysKTc2d8jf39Coihj5NJsigWGpehNzAuTNW:NodeID-LZRzom6ezd9KBFSno6vvE3Ff7bnTUchDA",
+          "srEkGJdtUmuy6yysKTc2d8jf39Coihj5NJsigWGpehNzAuTNW:NodeID-Q2YcA8eqWkzVnN6M5h73s1UPUzftvE4Sp"
+        ],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-DywAxnv8zuLtE1tco4CXFcAWd7Z5DQNek",
+          "11111111111111111111111111111111LpoYY:NodeID-5bNomTz89SyKffJWnEZGXXdwvSnZanVTS"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-FE6WTTtg1FvtgQMZBjjZ1qhZpPq4WoM4m",
+          "11111111111111111111111111111111LpoYY:NodeID-FkHyxMuq6DGNLdQtMKiLzhQQuwjSCqwHj",
+          "11111111111111111111111111111111LpoYY:NodeID-HL1Lr2fvgRpoJobZqCRknC1a2VpNj4ckk",
+          "11111111111111111111111111111111LpoYY:NodeID-MroySoB2Tffy37n93d44k2YmLHWEfbF6P",
+          "11111111111111111111111111111111LpoYY:NodeID-PaSvEqWq5ZESHSuNGTZeQL6sybzsQzoZ5"
+        ]
+      }
+    },
+    "errors": []
+  },
   "77b84e7a-d176-471c-9ddf-83399d0f56bc": {
     "_id": "77b84e7a-d176-471c-9ddf-83399d0f56bc",
     "runId": "77b84e7a-d176-471c-9ddf-83399d0f56bc",
