@@ -3507,6 +3507,64 @@
     },
     "errors": []
   },
+  "1641ece1-22cb-4bbe-ae02-45d2d4ec91f7": {
+    "_id": "1641ece1-22cb-4bbe-ae02-45d2d4ec91f7",
+    "runId": "1641ece1-22cb-4bbe-ae02-45d2d4ec91f7",
+    "network": "mainnet",
+    "startedAt": "2026-12-25T05:55:44.928Z",
+    "finishedAt": "2026-12-25T06:00:18.504Z",
+    "durationMs": 273576,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2192
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 153
+    },
+    "byAccessTier": {
+      "C": 338,
+      "unreachable": 176,
+      "A": 23
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-4xPFhnudEnoSKEFbQxNMXfWZGe4DTr5NH",
+          "11111111111111111111111111111111LpoYY:NodeID-4vRSaeFJNXXNZ5RrdVhfi8kQBY7bE5soU",
+          "11111111111111111111111111111111LpoYY:NodeID-9HizgmjxzLCBUdugwjSM3RBnyJewZ2CZ6",
+          "11111111111111111111111111111111LpoYY:NodeID-6cfGKmCWJXNfHTN3GZnFD65DbR8fgSn8H",
+          "11111111111111111111111111111111LpoYY:NodeID-8vurcQrXtt3ovy1yWnKkxyHydFbCCJ9AQ",
+          "11111111111111111111111111111111LpoYY:NodeID-QFqW2naS7irCybqFjdHrpF1z4SqHriSWb"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-BPWnPh2XCDy95dhNdgZ6ytxHpfr93VVmg",
+          "11111111111111111111111111111111LpoYY:NodeID-H7BYdTEsEDBqeg7XDeYgDZwW15xxUBjcE",
+          "11111111111111111111111111111111LpoYY:NodeID-K7X9gVp7x53jvEFEUqsJnwssKec2ZHZFr"
+        ]
+      }
+    },
+    "errors": []
+  },
   "164a11e2-b835-4ca1-8f72-aba8c6fede2e": {
     "_id": "164a11e2-b835-4ca1-8f72-aba8c6fede2e",
     "runId": "164a11e2-b835-4ca1-8f72-aba8c6fede2e",
