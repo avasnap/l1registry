@@ -26986,6 +26986,67 @@
     },
     "errors": []
   },
+  "aa4429d5-8fd3-47f8-9d56-712c313ec58f": {
+    "_id": "aa4429d5-8fd3-47f8-9d56-712c313ec58f",
+    "runId": "aa4429d5-8fd3-47f8-9d56-712c313ec58f",
+    "network": "mainnet",
+    "startedAt": "2026-12-28T06:19:24.662Z",
+    "finishedAt": "2026-12-28T06:23:58.777Z",
+    "durationMs": 274115,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2194
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 153
+    },
+    "byAccessTier": {
+      "C": 338,
+      "unreachable": 176,
+      "A": 23
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [
+          "2nCzBViQ5jxLaxkg9TABx6oXu1UGU7chM7G6XzPvW9ehP8RfrJ:NodeID-5Q3wD7bdchnMBxqPsMELQr9pbcrVbsZ9C"
+        ],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-DywAxnv8zuLtE1tco4CXFcAWd7Z5DQNek",
+          "11111111111111111111111111111111LpoYY:NodeID-E5HpruNZc4rLWLF5RsFmPRD1HGhD5Fbd7",
+          "11111111111111111111111111111111LpoYY:NodeID-EYAZXY5tyz7JzPpgNNaHh1iWTqjZ9DhXJ",
+          "11111111111111111111111111111111LpoYY:NodeID-8MGoTPUouB48snkWNZFXzpD7nuyWLD7Xt",
+          "11111111111111111111111111111111LpoYY:NodeID-Gn8N5UbYJFTnnnyWzzrmZhL7gKxFif9nr",
+          "11111111111111111111111111111111LpoYY:NodeID-Ld5Yh3Pmg4ay5cwpcCDrxFLmXKsJdVxeF"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-5h3GjwRs4cndBMxxfRpuDMyrX9SF9dPoe",
+          "11111111111111111111111111111111LpoYY:NodeID-DwXjtHUrtuxdhekzCzHdEaoXHmFHRNLSF",
+          "11111111111111111111111111111111LpoYY:NodeID-Q168zBYdyYjQNPcXmZSEmDF8Nht9gYDPe",
+          "2nCzBViQ5jxLaxkg9TABx6oXu1UGU7chM7G6XzPvW9ehP8RfrJ:NodeID-PNRuqmvcqC9AJ98ei4qWTkDPG4LXoUvxf"
+        ]
+      }
+    },
+    "errors": []
+  },
   "aa80341f-317a-4adc-b4cb-fd1d8adb7ee6": {
     "_id": "aa80341f-317a-4adc-b4cb-fd1d8adb7ee6",
     "runId": "aa80341f-317a-4adc-b4cb-fd1d8adb7ee6",
