@@ -12872,8 +12872,8 @@
     },
     "rpcEndpoints": [],
     "rpcVerified": false,
-    "dataApiCovered": true,
-    "accessTier": "A",
+    "dataApiCovered": false,
+    "accessTier": "C",
     "genesisData": null,
     "provenance": {
       "blockchainId": "pchain",
@@ -12894,10 +12894,10 @@
     "conflicts": [],
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "19c1455561220f63fd3344ec39e075dd26d1edb3b95f6765d364e3f0d298e8ce",
+    "contentHash": "ebdcb2c7317b6e7938ea86e5b4865e8215cd0ad4a88aaaceda017429904088a6",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-06-10T23:28:41.642Z",
-    "lastUpdatedAt": "2026-06-10T23:28:41.642Z",
+    "lastSeenAt": "2026-12-30T23:35:54.437Z",
+    "lastUpdatedAt": "2026-12-30T23:35:54.437Z",
     "staleSince": null
   },
   "2uG4mYNKeovqcq93znwnGBs6FiucrTYj7NiLFKasayThwVY4LJ": {
