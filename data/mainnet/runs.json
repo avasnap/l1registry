@@ -31557,6 +31557,75 @@
     },
     "errors": []
   },
+  "c54fcc87-cf7f-443a-99b0-0f713d2fa0c8": {
+    "_id": "c54fcc87-cf7f-443a-99b0-0f713d2fa0c8",
+    "runId": "c54fcc87-cf7f-443a-99b0-0f713d2fa0c8",
+    "network": "mainnet",
+    "startedAt": "2026-12-31T06:13:00.539Z",
+    "finishedAt": "2026-12-31T06:17:34.818Z",
+    "durationMs": 274279,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2176
+    },
+    "byVmType": {
+      "subnet-evm": 153,
+      "custom": 384
+    },
+    "byAccessTier": {
+      "C": 339,
+      "unreachable": 176,
+      "A": 22
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [
+          "11111111111111111111111111111111LpoYY:NodeID-Fax1JaoRGWTsX6B2u1QVDb3AMFAvp7vKP",
+          "11111111111111111111111111111111LpoYY:NodeID-Dj8NmSeAFp8dFjwJod6ByHh6Fg2AnjHxv",
+          "11111111111111111111111111111111LpoYY:NodeID-DgP2xmphq6pi5M4DkAxiA8si7xmU7PT3P"
+        ],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-FB1bB7Fzph2bEKkHyynWpZR4vRA3A96S6",
+          "11111111111111111111111111111111LpoYY:NodeID-2R7oFvhQPdZ7jMpEn7BDkHW8o3BmGqzQ3",
+          "11111111111111111111111111111111LpoYY:NodeID-61kQapCsVHyooeo8Uqu987drcJcBLJaaQ",
+          "11111111111111111111111111111111LpoYY:NodeID-KjKmhXjjkwZXsTheS6PDyz4vJ8gqCNdXu",
+          "11111111111111111111111111111111LpoYY:NodeID-4vRSaeFJNXXNZ5RrdVhfi8kQBY7bE5soU",
+          "11111111111111111111111111111111LpoYY:NodeID-KLiUDfG672VocEHwbAwGxxFdCHovg1Zp5",
+          "11111111111111111111111111111111LpoYY:NodeID-4paPhE2f3V5oLsEecSYJSpL11M8P6QCvN",
+          "11111111111111111111111111111111LpoYY:NodeID-AsxMr9xYHe1FKemLDiZKcTNS44ngSf27N",
+          "11111111111111111111111111111111LpoYY:NodeID-2sNYafYrpqSjsGspW2emjd6TqNTtWz74S"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-4AWHc6b817tKesbKJ22EAEsJa4GkrDuNE",
+          "11111111111111111111111111111111LpoYY:NodeID-5RuEXmu7SJpf8bwuY17UpMpoEsGZRWnuj",
+          "11111111111111111111111111111111LpoYY:NodeID-Ezk1hTiN5bogETxygJ5NciRvHXgXvUVVM",
+          "11111111111111111111111111111111LpoYY:NodeID-Fne9db1hHMxQBPF2iT85VViuumbrr1TEd",
+          "11111111111111111111111111111111LpoYY:NodeID-JqVwhr995DJVkh8z6u79nRknt34pmdjNY",
+          "11111111111111111111111111111111LpoYY:NodeID-KKh1CxBvguerE7gPrU8TDMqKaVBRGYywV",
+          "11111111111111111111111111111111LpoYY:NodeID-MroySoB2Tffy37n93d44k2YmLHWEfbF6P"
+        ]
+      }
+    },
+    "errors": []
+  },
   "c55abb45-24db-47b0-b28b-f0c0ae38bf61": {
     "_id": "c55abb45-24db-47b0-b28b-f0c0ae38bf61",
     "runId": "c55abb45-24db-47b0-b28b-f0c0ae38bf61",
