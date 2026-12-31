@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 583,
-      "totalWeight": "176422593491787426"
+      "count": 579,
+      "totalWeight": "176046281051922874"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "23d3293618d7d0c8776d727be88bb7a376929e4a96c6a098d81ed801f6de9bd5",
+    "contentHash": "babae2f204b6c9d14a8252db6036fa7c530f7bc5ac9628584ce8774fad15e5fd",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-31T14:29:20.687Z",
-    "lastUpdatedAt": "2026-12-31T14:29:20.687Z",
+    "lastSeenAt": "2026-12-31T23:32:11.711Z",
+    "lastUpdatedAt": "2026-12-31T23:32:11.711Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -19810,9 +19810,9 @@
     "managerChainId": "11111111111111111111111111111111LpoYY",
     "managerAddress": null,
     "blockchainIds": [
-      "2XjFzmriwsF5rqogVhDhG3zvX9UmstJ7zpkp6Y6VLoz5yr5ycz",
+      "LeyX47frw3DQimRm6wW93Dc5DQVL6ahNMgzmvbDW6FTP6tfon",
       "2os3CdKboQTRahXopfQrmFnW4y3bWH8wCft3NLHvmNW3c2JJMe",
-      "LeyX47frw3DQimRm6wW93Dc5DQVL6ahNMgzmvbDW6FTP6tfon"
+      "2XjFzmriwsF5rqogVhDhG3zvX9UmstJ7zpkp6Y6VLoz5yr5ycz"
     ],
     "validatorSummary": {
       "count": 0,
@@ -19831,10 +19831,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "eaf875f03d11191c1461d1a961e38798aaa2342b2e7def3fa020db405da22126",
+    "contentHash": "2c8fbc6b149696a52d864de39fe541ebae810ecb5cf538ad8d47c3aee9ab8573",
     "firstSeenAt": "2026-10-05T14:32:36.143Z",
-    "lastSeenAt": "2026-12-29T07:00:19.672Z",
-    "lastUpdatedAt": "2026-12-29T07:00:19.672Z",
+    "lastSeenAt": "2026-12-31T23:32:11.711Z",
+    "lastUpdatedAt": "2026-12-31T23:32:11.711Z",
     "staleSince": null
   },
   "y7aBBVA5nm5i3qv67AMVi7in4BGs2GG1SE54BivuFUY5ix6Ht": {
