@@ -15,8 +15,8 @@
       "2oYMBNV4eNHyqk2fjjV5nVQLDbtmNJzq5s3qs3Lo6ftnC6FByM"
     ],
     "validatorSummary": {
-      "count": 579,
-      "totalWeight": "176046281051922874"
+      "count": 576,
+      "totalWeight": "176118366511971415"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "babae2f204b6c9d14a8252db6036fa7c530f7bc5ac9628584ce8774fad15e5fd",
+    "contentHash": "5ebdbdc51efab4bc5864c334856b28aaf9de047b1c0cb4401f4d4a522bb7642c",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-31T23:32:11.711Z",
-    "lastUpdatedAt": "2026-12-31T23:32:11.711Z",
+    "lastSeenAt": "2027-01-01T06:47:09.772Z",
+    "lastUpdatedAt": "2027-01-01T06:47:09.772Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {

@@ -38372,6 +38372,65 @@
     },
     "errors": []
   },
+  "e6a11fc1-e852-455d-8084-f42288be8e61": {
+    "_id": "e6a11fc1-e852-455d-8084-f42288be8e61",
+    "runId": "e6a11fc1-e852-455d-8084-f42288be8e61",
+    "network": "mainnet",
+    "startedAt": "2027-01-01T06:47:09.772Z",
+    "finishedAt": "2027-01-01T06:52:43.598Z",
+    "durationMs": 333826,
+    "enumSource": "pchain",
+    "enrichmentEnabled": true,
+    "totals": {
+      "blockchains": 537,
+      "subnets": 515,
+      "l1s": 356,
+      "legacySubnets": 158,
+      "permissioned": 158,
+      "validators": 2169
+    },
+    "byVmType": {
+      "custom": 384,
+      "subnet-evm": 153
+    },
+    "byAccessTier": {
+      "C": 339,
+      "unreachable": 176,
+      "A": 22
+    },
+    "diff": {
+      "blockchains": {
+        "new": [],
+        "changed": [],
+        "wentStale": []
+      },
+      "subnets": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY"
+        ],
+        "wentStale": []
+      },
+      "validators": {
+        "new": [],
+        "changed": [
+          "11111111111111111111111111111111LpoYY:NodeID-MC4VPNTkmbeyVZnm2eQN1UB8kCV4MUnfT",
+          "11111111111111111111111111111111LpoYY:NodeID-A8s1Y2b9EQAR7wuYDCY1bfXYVErxGsH2D",
+          "11111111111111111111111111111111LpoYY:NodeID-F3rZS6LcSBDGF1Y28QFdRi7ZjESmS5aHD",
+          "11111111111111111111111111111111LpoYY:NodeID-H1yZ17sZyZe12kT52ywW3QnVBySqUHLET",
+          "11111111111111111111111111111111LpoYY:NodeID-5PvfcnfPd3MLnpq4MujxvBQHPwtdjYk8s"
+        ],
+        "wentStale": [
+          "11111111111111111111111111111111LpoYY:NodeID-6J3LY7ojkK7WCZzmArvxEozaESDMb42hX",
+          "11111111111111111111111111111111LpoYY:NodeID-AhWHybqJinBfvhGLWJ9Ao3DrvHwPTRMQ5",
+          "11111111111111111111111111111111LpoYY:NodeID-DywAxnv8zuLtE1tco4CXFcAWd7Z5DQNek",
+          "11111111111111111111111111111111LpoYY:NodeID-FEtgjYGndfWGzLZELTJJoikpSobjVKTjk",
+          "11111111111111111111111111111111LpoYY:NodeID-PsESW7UZwvLmapQE49gGfoppv86tLLAAT"
+        ]
+      }
+    },
+    "errors": []
+  },
   "e6e28427-e48e-4350-9db6-a3a20d5066c2": {
     "_id": "e6e28427-e48e-4350-9db6-a3a20d5066c2",
     "runId": "e6e28427-e48e-4350-9db6-a3a20d5066c2",
