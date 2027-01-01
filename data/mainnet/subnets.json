@@ -16,7 +16,7 @@
     ],
     "validatorSummary": {
       "count": 576,
-      "totalWeight": "176118366511971415"
+      "totalWeight": "175629533987779280"
     },
     "provenance": {
       "isL1": "derived",
@@ -31,10 +31,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "5ebdbdc51efab4bc5864c334856b28aaf9de047b1c0cb4401f4d4a522bb7642c",
+    "contentHash": "c9b55bea8724fdd1e0763bff8401e3b08d67c62d8871b0efbe4af2648350622a",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2027-01-01T06:47:09.772Z",
-    "lastUpdatedAt": "2027-01-01T06:47:09.772Z",
+    "lastSeenAt": "2027-01-01T19:47:52.817Z",
+    "lastUpdatedAt": "2027-01-01T19:47:52.817Z",
     "staleSince": null
   },
   "1H2TczJ1U6x9VWLsSXCjy9NUN72LJM87axKe7T6Zh8fk3cXb6": {
@@ -16396,7 +16396,7 @@
     ],
     "validatorSummary": {
       "count": 218,
-      "totalWeight": "46000171037"
+      "totalWeight": "46000173237"
     },
     "provenance": {
       "isL1": "derived",
@@ -16411,10 +16411,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "34ddee17f6b8f0b7d463785d33e86e808ce0f3dbd64b5799e0b42908ec3e3ef1",
+    "contentHash": "ea62c2bbdddcf3020e6d724fa71e5bf43d821231d7c8606a5b502fab8b920fb9",
     "firstSeenAt": "2026-06-10T21:06:39.932Z",
-    "lastSeenAt": "2026-12-30T23:35:54.437Z",
-    "lastUpdatedAt": "2026-12-30T23:35:54.437Z",
+    "lastSeenAt": "2027-01-01T19:47:52.817Z",
+    "lastUpdatedAt": "2027-01-01T19:47:52.817Z",
     "staleSince": null
   },
   "f6ewGNYxGRjQ1SFfhL2tiHCMHzz9AHdTuPe11dRNarGbp3dES": {
@@ -19810,9 +19810,9 @@
     "managerChainId": "11111111111111111111111111111111LpoYY",
     "managerAddress": null,
     "blockchainIds": [
-      "LeyX47frw3DQimRm6wW93Dc5DQVL6ahNMgzmvbDW6FTP6tfon",
+      "2XjFzmriwsF5rqogVhDhG3zvX9UmstJ7zpkp6Y6VLoz5yr5ycz",
       "2os3CdKboQTRahXopfQrmFnW4y3bWH8wCft3NLHvmNW3c2JJMe",
-      "2XjFzmriwsF5rqogVhDhG3zvX9UmstJ7zpkp6Y6VLoz5yr5ycz"
+      "LeyX47frw3DQimRm6wW93Dc5DQVL6ahNMgzmvbDW6FTP6tfon"
     ],
     "validatorSummary": {
       "count": 0,
@@ -19831,10 +19831,10 @@
     },
     "fetchErrors": [],
     "stale": false,
-    "contentHash": "2c8fbc6b149696a52d864de39fe541ebae810ecb5cf538ad8d47c3aee9ab8573",
+    "contentHash": "eaf875f03d11191c1461d1a961e38798aaa2342b2e7def3fa020db405da22126",
     "firstSeenAt": "2026-10-05T14:32:36.143Z",
-    "lastSeenAt": "2026-12-31T23:32:11.711Z",
-    "lastUpdatedAt": "2026-12-31T23:32:11.711Z",
+    "lastSeenAt": "2027-01-01T19:47:52.817Z",
+    "lastUpdatedAt": "2027-01-01T19:47:52.817Z",
     "staleSince": null
   },
   "y7aBBVA5nm5i3qv67AMVi7in4BGs2GG1SE54BivuFUY5ix6Ht": {
